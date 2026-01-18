@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tech-Shop</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body onload="loadProducts(); updateCartCount();">
+    <header class="navbar">
+        <div class="nav-left" onclick="location.href='index.html'">
+            Tech-Shop
+        </div>
+
+        <div class="nav-right">
+            <span class="nav-icon">🔍</span>
+
+            <span class="nav-icon cart-icon" onclick="location.href='Extra_Files/Cart.html'">
+                🛒 <span id="cartCount">0</span>
+            </span>
+
+            <span class="nav-icon" onclick="location.href='Extra_Files/login.html'">
+                👤
+            </span>
+        </div>
+    </header>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <p class="small-title">boAt Airdopes 131</p>
+
+            <h1>
+                Featherweight For <br>
+                Comfort All-Day.
+            </h1>
+
+            <div class="hero-price">
+                ₹1,099 <span>₹2,990</span>
+            </div>
+
+            <button class="hero-btn" onclick="location.href='Extra_Files/product-bassheads-110.html'">
+                Shop Now
+            </button>
+        </div>
+
+        <div class="hero-img" onclick="location.href='Extra_Files/product-bassheads-110.html'" style="cursor:pointer;">
+            <img src="https://www.boat-lifestyle.com/cdn/shop/files/AD_131_Silicon_2_1800x.png?v=1745912284"
+                alt="Airdopes">
+        </div>
+    </section>
+    <BR>
+    <BR>
+    <BR>
+    <!-- featured products:- -->
+    <div class="featured-row">
+
+        <!-- JBL Endurance Run -->
+        <div class="feat-item" onclick="location.href='Extra_Files/product-jbltune-760nc.html'">
+            <img src="./Source/JBL _sports.png">
+            <p>JBL Endurance Run Sports</p>
+            <h3 class="price">₹999 <span>₹1,399</span></h3>
+        </div>
+
+        <!-- boAt Airdopes 203 -->
+        <div class="feat-item" onclick="location.href='Extra_Files/product-airpodes-203.html'">
+            <img
+                src="https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Entertainment/Headphones%20and%20Earphones/Images/306840_0_da0j79.png">
+            <p>boAt Airdopes 203</p>
+            <h3 class="price">₹1,074 <span>₹1,599</span></h3>
+        </div>
+
+        <!-- boAt Rockerz 518 -->
+        <div class="feat-item mid" onclick="location.href='Extra_Files/product-rockerz-518.html'">
+            <img src="./Source/Boat_rockers_518.png">
+            <p>boAt Rockerz 518</p>
+            <h3 class="price">₹1,299 <span>₹3,990</span></h3>
+        </div>
+
+        <!-- JBL Tune 760NC -->
+        <div class="feat-item" onclick="location.href='Extra_Files/product-jbltune-760nc.html'">
+            <img src="./Source/JBL_Tune.png">
+            <p>JBL Tune 760NC</p>
+            <h3 class="price">₹5,999 <span>₹7,999</span></h3>
+        </div>
+
+        <!-- boAt Rockerz 255 -->
+        <div class="feat-item" onclick="location.href='Extra_Files/product-rockerz-225.html'">
+            <img src="https://www.boat-lifestyle.com/cdn/shop/products/255red-PhotoRoom.png-PhotoRoom.png?v=1685699388">
+            <p>boAt Rockerz 255</p>
+            <h3 class="price">₹899 <span>₹1,299</span></h3>
+        </div>
+
+    </div>
+
+
+    <!-- TOP PRODUCTS -->
+    <CENTER>
+        <h2 class="section-title">Top Products</h2>
+    </CENTER>
+    <div class="categories">
+        <span class="active" onclick="filterCategory('All')">All</span>
+        <span onclick="filterCategory('Headphones')">Headphones</span>
+        <span onclick="filterCategory('Earbuds')">Earbuds</span>
+        <span onclick="filterCategory('Earphones')">Earphones</span>
+        <span onclick="filterCategory('Neckbands')">Neckbands</span>
+    </div>
+
+    <div id="productGrid" class="product-grid"></div>
+
+    <section class="advantages-section">
+        <h2>Our Advantages</h2>
+
+        <div class="adv-row">
+
+            <div class="adv-item">
+                <i class="fas fa-truck-fast adv-icon"></i>
+                <div>
+                    <h4>Express Delivery</h4>
+                    <p>Ships in 24 Hours</p>
+                </div>
+            </div>
+
+            <div class="adv-item">
+                <i class="fas fa-shield-halved adv-icon"></i>
+                <div>
+                    <h4>Brand Warranty</h4>
+                    <p>100% Original products</p>
+                </div>
+            </div>
+
+            <div class="adv-item">
+                <i class="fas fa-tags adv-icon"></i>
+                <div>
+                    <h4>Exciting Deals</h4>
+                    <p>On all prepaid orders</p>
+                </div>
+            </div>
+
+            <div class="adv-item">
+                <i class="fas fa-lock adv-icon"></i>
+                <div>
+                    <h4>Secure Payments</h4>
+                    <p>SSL / Secure Certificate</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-col subscribe-box">
+                <h3>Tech-Shop</h3>
+                <p>Subscribe to our Email alerts to receive early discount offers, and new product info.</p>
+
+                <div class="subscribe-row">
+                    <input type="email" placeholder="Email Address" class="email-input">
+                    <button class="btn-sub">Subscribe</button>
+                </div>
+            </div>
+
+
+            <div class="footer-col">
+                <h4>Help</h4>
+                <p>FAQs</p>
+                <p>Track Order</p>
+                <p>Cancel order</p>
+                <p>Return order</p>
+                <p>Warranty info</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Policies</h4>
+                <p>Return Policy</p>
+                <p>Security</p>
+                <p>Sitemap</p>
+                <p>Privacy policy</p>
+                <p>Terms & conditions</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Company</h4>
+                <p>About us</p>
+                <p>Contact us</p>
+                <p>Service centres</p>
+                <p>Careers</p>
+                <p>Affiliates</p>
+            </div>
+
+        </div>
+
+        <p class="footer-bottom">2024 | All Rights Reserved</p>
+
+        <div class="social-icons">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+        </div>
+
+
+    </footer>
+
+
+    <script src="./app.js"></script>
+</body>
+
+</html>

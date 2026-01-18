@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>All Products | Tech-Shop</title>
+
+  <!-- MAIN CSS (navbar + common styles) -->
+  <link rel="stylesheet" href="../style.css">
+
+  <!-- ALL PRODUCTS CSS -->
+  <link rel="stylesheet" href="./all-products.css">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body onload="loadAllProducts(); updateCartCount();">
+
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="nav-left">
+      <h2 onclick="location.href='../index.html'">Tech-Shop</h2>
+    </div>
+
+    <div class="nav-right">
+      <span class="icon" onclick="location.href='../index.html'">🏠</span>
+
+      <span class="icon cart-icon" onclick="location.href='Cart.html'">
+        🛒 <span id="cartCount">0</span>
+      </span>
+
+      <span class="icon" onclick="location.href='login.html'">Login</span>
+    </div>
+  </header>
+
+  <!-- PAGE TITLE -->
+  <h2 class="page-title">All Products</h2>
+
+  <!-- PRODUCT GRID -->
+  <div id="productGrid" class="product-grid"></div>
+
+  <!-- JS -->
+  <script src="./all-products.js"></script>
+</body>
+</html>
